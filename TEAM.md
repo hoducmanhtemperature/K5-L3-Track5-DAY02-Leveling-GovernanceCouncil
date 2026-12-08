@@ -9,7 +9,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | hoducmanhtemperature | | | Chủ tịch hội đồng | Đọc hồ sơ MKT-07 và 7 thẻ vai, tự diễn phiên hội đồng, soạn biên bản Phần A (0002) và Phần B (0003), lập bảng RACI 5 quyết định, tự chấm mức trưởng thành governance, chạy kiểm tra tự động và mở PR |
+| 1 | hoducmanhtemperature | Hồ Đức Mạnh | 2A202603609 | Chủ tịch hội đồng | Đọc hồ sơ MKT-07 và 7 thẻ vai, tự diễn phiên hội đồng, soạn biên bản Phần A (0002) và Phần B (0003), lập bảng RACI 5 quyết định, tự chấm mức trưởng thành governance, chạy kiểm tra tự động và mở PR |
 
 ## INDIVIDUAL
 
